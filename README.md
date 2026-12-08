@@ -105,8 +105,8 @@
 | Followers | 2 |
 | Following | 3 |
 | Since | 2015 |
-| Top languages | JavaScript×16, HTML×7, Other×6, Python×4, Shell×3, Go×3 |
-| Updated | 2026-12-07 |
+| Top languages | JavaScript×18, Other×6, HTML×5, Python×4, Shell×3, Go×3 |
+| Updated | 2026-12-08 |
 
 <!-- SUMMARY:END -->
 
