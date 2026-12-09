@@ -100,13 +100,13 @@
 
 | | |
 |---|---|
-| Public repos | 61 |
-| Own repos | 54 |
+| Public repos | 64 |
+| Own repos | 57 |
 | Followers | 2 |
 | Following | 3 |
 | Since | 2015 |
-| Top languages | JavaScript×18, Other×6, HTML×5, Python×4, Shell×3, Go×3 |
-| Updated | 2026-12-08 |
+| Top languages | JavaScript×18, Other×8, HTML×5, Python×4, Shell×3, Go×3 |
+| Updated | 2026-12-09 |
 
 <!-- SUMMARY:END -->
 
